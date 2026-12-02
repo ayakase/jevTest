@@ -1,0 +1,31 @@
+{
+  "name": "jev-typesafeai-demo",
+  "version": "1.0.0",
+  "description": "Demo all major use cases of Jev (TypeSafe AI) System One decision model",
+  "type": "module",
+  "main": "src/run-all.js",
+  "scripts": {
+    "start": "node --env-file=.env src/run-all.js",
+    "benchmark": "node --env-file=.env src/benchmark.js",
+    "complex": "node --env-file=.env src/complex-reasoning.js",
+    "usecase:1": "node --env-file=.env src/usecases/01-support-triage.js",
+    "usecase:2": "node --env-file=.env src/usecases/02-agent-guardrails.js",
+    "usecase:3": "node --env-file=.env src/usecases/03-content-moderation.js",
+    "usecase:4": "node --env-file=.env src/usecases/04-context-compaction.js",
+    "usecase:5": "node --env-file=.env src/usecases/05-lead-qualification.js",
+    "usecase:6": "node --env-file=.env src/usecases/06-semantic-routing.js"
+  },
+  "keywords": [
+    "typesafe-ai",
+    "jev",
+    "system-one",
+    "ai-agent",
+    "guardrails",
+    "decision-model",
+    "openrouter",
+    "benchmark",
+    "complex-reasoning"
+  ],
+  "author": "",
+  "license": "MIT"
+}
